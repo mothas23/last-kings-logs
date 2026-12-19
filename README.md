@@ -4,6 +4,10 @@ Guía de mejora de raid de WoW Forever. Arriba de la página eliges el jugador, 
 
 - Chico Romeo, brujo Affliction
 - Mati Fernandez, cazador
+- August Mazuraff, chamán Enhancement
+- Wanders Alter, paladín Retribution
+- Ghoul Einstein, sacerdote Holy (se compara por curación)
+- Press Bancaa, guerrero Protection (tanque)
 
 Datos de forever.warcraftlogs.com del 19 de diciembre de 2026.
 
