@@ -9,6 +9,6 @@ Guía de mejora de raid de WoW Forever. Arriba de la página eliges el jugador, 
 - Ghoul Einstein, sacerdote Holy (healer, se compara por curación)
 - Press Bancaa, guerrero Protection (tanque)
 
-Datos de forever.warcraftlogs.com del 19 de diciembre de 2026.
+Datos de forever.warcraftlogs.com del 21 de diciembre de 2026, con la raid de Barrow Deeps del 20 de diciembre.
 
 Descarga `index.html` y ábrelo en el navegador.
